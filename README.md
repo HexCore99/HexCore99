@@ -6,14 +6,14 @@
   <a href="mailto:siabulhassan@gmail.com"><img src="./assets/contact-email.svg" alt="Email"></a>
 </p>
 
-## Selected work
+## Top work
 
 <p>
-  <a href="https://github.com/HexCore99/Taskora"><img src="./assets/taskora.svg" width="50%" alt="Taskora — An offline Kanban board that keeps your tasks on your machine. JavaScript, Rust, Tauri, React, SQLite."></a><a href="https://github.com/HexCore99/wholocks"><img src="./assets/wholocks.svg" width="50%" alt="WhoLocks — Find the process locking a file or folder from Explorer or the terminal. Rust, Windows API."></a>
+  <a href="https://github.com/HexCore99/hexnotch"><img src="./assets/hexnotch.svg" width="50%" alt="HexNotch — A customizable Windows desktop notch for app search, music, and quick tools. Rust, GPUI."></a><a href="https://github.com/HexCore99/Taskora"><img src="./assets/taskora.svg" width="50%" alt="Taskora — An offline Kanban board that keeps your tasks on your machine. JavaScript, Rust, Tauri, React, SQLite."></a>
 </p>
 
 <p>
-  <a href="https://github.com/HexCore99/QuickJudge"><img src="./assets/quickjudge.svg" width="50%" alt="QuickJudge — Submit code, check the verdict, and follow the contest leaderboard. JavaScript, Python, React, Express, MySQL."></a><a href="https://github.com/HexCore99/neural-movie-recommender"><img src="./assets/movie-recommender.svg" width="50%" alt="Neural Movie Recommender — Find films with a recommendation model trained using neural collaborative filtering. Python, TensorFlow, Flask, Next.js."></a>
+  <a href="https://github.com/HexCore99/wholocks"><img src="./assets/wholocks.svg" width="50%" alt="WhoLocks — Find the process locking a file or folder from Explorer or the terminal. Rust, Windows API."></a><a href="https://github.com/HexCore99/QuickJudge"><img src="./assets/quickjudge.svg" width="50%" alt="QuickJudge — Submit code, check the verdict, and follow the contest leaderboard. JavaScript, Python, React, Express, MySQL."></a>
 </p>
 
 ## Languages
